@@ -1,4 +1,8 @@
-\# Python Day 1 - Fundamentals
+
+
+\# Day 1 Python Fundamentals
+
+print("Day 1 Python Fundamentals completed")
 
 
 
