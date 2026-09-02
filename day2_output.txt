@@ -1,0 +1,28 @@
+Arithmetic Operators
+Addition: 13
+Subtraction: 7
+Multiplication: 30
+Division: 3.3333333333333335
+Floor Division: 3
+Modulus: 1
+Power: 1000
+
+Comparison Operators
+a == b: False
+a != b: True
+a > b: True
+a < b: False
+a >= b: True
+a <= b: False
+
+Assignment Operators
+Initial x: 10
+After x += 5: 15
+After x -= 3: 12
+After x *= 2: 24
+After x /= 4: 6.0
+
+Logical Operators
+age > 18 and has_id: True
+age > 18 or has_id: True
+not has_id: False
