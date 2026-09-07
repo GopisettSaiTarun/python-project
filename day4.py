@@ -1,17 +1,12 @@
 # Day 4 - Python Loops
 
-
-# 1. For Loop
-
-print("1. FOR LOOP")
+print("1. For Loop")
 
 for i in range(1, 6):
     print("Number:", i)
 
 
-# 2. For Loop with List
-
-print("\n2. FOR LOOP WITH LIST")
+print("\n2. For Loop with List")
 
 fruits = ["Apple", "Banana", "Mango", "Orange"]
 
@@ -19,9 +14,7 @@ for fruit in fruits:
     print("Fruit:", fruit)
 
 
-# 3. For Loop with String
-
-print("\n3. FOR LOOP WITH STRING")
+print("\n3. For Loop with String")
 
 name = "Python"
 
@@ -29,9 +22,7 @@ for letter in name:
     print(letter)
 
 
-# 4. While Loop
-
-print("\n4. WHILE LOOP")
+print("\n4. While Loop")
 
 count = 1
 
@@ -40,9 +31,7 @@ while count <= 5:
     count += 1
 
 
-# 5. While Loop with Condition
-
-print("\n5. WHILE LOOP WITH CONDITION")
+print("\n5. While Loop with Condition")
 
 number = 10
 
@@ -51,9 +40,7 @@ while number >= 5:
     number -= 1
 
 
-# 6. Break Statement
-
-print("\n6. BREAK STATEMENT")
+print("\n6. Break Statement")
 
 for i in range(1, 10):
     if i == 6:
@@ -62,9 +49,7 @@ for i in range(1, 10):
     print("Number:", i)
 
 
-# 7. Continue Statement
-
-print("\n7. CONTINUE STATEMENT")
+print("\n7. Continue Statement")
 
 for i in range(1, 6):
     if i == 3:
@@ -73,9 +58,7 @@ for i in range(1, 6):
     print("Number:", i)
 
 
-# 8. Nested Loop
-
-print("\n8. NESTED LOOP")
+print("\n8. Nested Loop")
 
 for i in range(1, 4):
     for j in range(1, 4):
